@@ -1,0 +1,13 @@
+[package]
+name = "video-converter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.28", default-features = true }
+rfd = "0.14"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1
