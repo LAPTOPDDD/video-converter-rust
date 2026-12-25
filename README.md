@@ -30,6 +30,11 @@ cd VIDEO-CONVERTER
 cargo run
 ```
 
+## Готовый файл (Windows)
+
+В репозитории уже лежит собранный файл: **`video-converter-windows.exe`** (Windows x64).  
+Можно просто скачать и запустить (нужен установленный FFmpeg в `PATH`).
+
 ## Сборка release (.exe / бинарник)
 
 ```bash
